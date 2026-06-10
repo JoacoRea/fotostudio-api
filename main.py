@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from models import Cliente, Sesion, EstadoSesion
 
 app = FastAPI(
     title="FotoStudio API",
